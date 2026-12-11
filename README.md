@@ -1,6 +1,8 @@
-# Jorte icon codes — icon images
+# Jorte icon codes — icon images / Códigos de iconos de Jorte — imágenes de los iconos
 
-Small icon images for the [Jorte icon codes catalog](https://gist.github.com/grangurug/adf1e961859687923b84e170c8eaabc5) gist. 100 icons.
+Small icon images for the [Jorte icon codes catalog](https://gist.github.com/grangurug/adf1e961859687923b84e170c8eaabc5) gist. 100 icons. 
+
+Imágenes pequeñas de los iconos para el gist del catálogo de códigos de iconos de Jorte. 100 iconos. La tabla se mantiene en inglés.
 
 | Icon | Name | Code |
 |---|---|---|
@@ -106,3 +108,5 @@ Small icon images for the [Jorte icon codes catalog](https://gist.github.com/gra
 | <img src="icons/jorte-1010-1-hearts.png" width="32"> | Colourful hearts (animated icon) | `jorte_1010_1,0,10,100` |
 
 Icon artwork belongs to Jorte; small crops are shown only to identify each code.
+
+El arte de los iconos pertenece a Jorte; los recortes pequeños se muestran solo para identificar cada código.
