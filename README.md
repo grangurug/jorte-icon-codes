@@ -1,11 +1,11 @@
 # Jorte icon codes — icon images
 
-Small icon images for the [Jorte icon codes catalog](https://gist.github.com/grangurug/adf1e961859687923b84e170c8eaabc5) gist. 63 icons.
+Small icon images for the [Jorte icon codes catalog](https://gist.github.com/grangurug/adf1e961859687923b84e170c8eaabc5) gist. 100 icons.
 
 | Icon | Name | Code |
 |---|---|---|
 | <img src="icons/jorte-30-1-star.png" width="40"> | Star | `jorte_30_1,0,10,100` |
-| <img src="icons/jorte-65-1-child.png" width="40"> | Child | `jorte_65_1,0,10,100` |
+| <img src="icons/jorte-65-1-baby-bottle.png" width="40"> | Baby with bottle | `jorte_65_1,0,10,100` |
 | <img src="icons/jorte-70-2-cake.png" width="40"> | Cake | `jorte_70_2,0,10,100` |
 | <img src="icons/jorte-86-1-red-car.png" width="40"> | Red car | `jorte_86_1,0,10,100` |
 | <img src="icons/jorte-480-1-confetti.png" width="40"> | Confetti | `jorte_480_1,0,10,100` |
@@ -28,7 +28,7 @@ Small icon images for the [Jorte icon codes catalog](https://gist.github.com/gra
 | <img src="icons/babyen2-015-pill.png" width="40"> | Pill | `jorte.babyen.iconset.2.free_001_015,0,10,100` |
 | <img src="icons/jorte-600-1-tent.png" width="40"> | Tent (camping) | `jorte_600_1,0,10,100` |
 | <img src="icons/jorte-100-1-piano.png" width="40"> | Piano | `jorte_100_1,0,10,100` |
-| <img src="icons/jorte-1480-1-confetti-animated.png" width="40"> | Confetti (animated icon) | `jorte_1480_1,0,10,100` |
+| <img src="icons/jorte-1480-1-party-popper.png" width="40"> | Confetti (animated icon) | `jorte_1480_1,0,10,100` |
 | <img src="icons/iconset6-007-warning.png" width="40"> | Red triangle with white exclamation mark (warning) | `jorte.overseacampaign.iconset.6.free_001_007,0,10,100` |
 | <img src="icons/babyen2-020-fork-spoon.png" width="40"> | Fork and spoon (variant from the 'baby' pack) | `jorte.babyen.iconset.2.free_001_020,0,10,100` |
 | <img src="icons/jorte-1098-1-dumbbells.png" width="40"> | Girl lifting dumbbells (animated icon) | `jorte_1098_1,0,10,100` |
@@ -67,5 +67,42 @@ Small icon images for the [Jorte icon codes catalog](https://gist.github.com/gra
 | <img src="icons/babyen2-023-diaper.png" width="40"> | Diaper (baby pack) | `jorte.babyen.iconset.2.free_001_023,0,10,100` |
 | <img src="icons/babyen2-024-swaddled.png" width="40"> | Swaddled baby (baby pack) | `jorte.babyen.iconset.2.free_001_024,0,10,100` |
 | <img src="icons/iconset9-001-ultrasound.png" width="40"> | Ultrasound monitor | `jorte.overseacampaign.iconset.9.free_001_001,0,10,100` |
+| <img src="icons/jorte-50-1-church.png" width="32"> | Church | `jorte_50_1,0,10,100` |
+| <img src="icons/jorte-97-1-motorbike-girl.png" width="32"> | Girl on a motorbike (green cap) | `jorte_97_1,0,10,100` |
+| <img src="icons/jorte-119-1-bowling.png" width="32"> | Bowling | `jorte_119_1,0,10,100` |
+| <img src="icons/jorte-510-1-phone.png" width="32"> | Mobile phone | `jorte_510_1,0,10,100` |
+| <img src="icons/jorte-540-1-taxi.png" width="32"> | Taxi (yellow car) | `jorte_540_1,0,10,100` |
+| <img src="icons/jorte-740-1-guitar.png" width="32"> | Electric guitar | `jorte_740_1,0,10,100` |
+| <img src="icons/jorte-800-1-american-football.png" width="32"> | American football | `jorte_800_1,0,10,100` |
+| <img src="icons/jorte-10-1-smiling-heart.png" width="32"> | Smiling heart | `jorte_10_1,0,10,100` |
+| <img src="icons/jorte-72-1-golf.png" width="32"> | Golf | `jorte_72_1,0,10,100` |
+| <img src="icons/jorte-82-1-skiing.png" width="32"> | Skiing | `jorte_82_1,0,10,100` |
+| <img src="icons/jorte-91-1-trash.png" width="32"> | Trash can | `jorte_91_1,0,10,100` |
+| <img src="icons/jorte-96-1-running.png" width="32"> | Girl running | `jorte_96_1,0,10,100` |
+| <img src="icons/jorte-580-1-boat.png" width="32"> | Boat | `jorte_580_1,0,10,100` |
+| <img src="icons/jorte-770-1-surfboard.png" width="32"> | Surfboard | `jorte_770_1,0,10,100` |
+| <img src="icons/jorte-780-1-baseball.png" width="32"> | Baseball | `jorte_780_1,0,10,100` |
+| <img src="icons/jorte-53-1-pumpkin.png" width="32"> | Halloween pumpkin | `jorte_53_1,0,10,100` |
+| <img src="icons/jorte-500-2-beer.png" width="32"> | Beer mug | `jorte_500_2,0,10,100` |
+| <img src="icons/jorte-90-2-fishing.png" width="32"> | Fishing | `jorte_90_2,0,10,100` |
+| <img src="icons/jorte-10-2-pink-hearts.png" width="32"> | Pink hearts | `jorte_10_2,0,10,100` |
+| <img src="icons/jorte-10-4-red-heart.png" width="32"> | Red heart | `jorte_10_4,0,10,100` |
+| <img src="icons/easter-012-basket.png" width="32"> | Easter basket with eggs | `jorte.easter.iconset.1.free_001_012,0,10,100` |
+| <img src="icons/easter-013-eggs.png" width="32"> | Coloured Easter eggs | `jorte.easter.iconset.1.free_001_013,0,10,100` |
+| <img src="icons/easter-014-chick.png" width="32"> | Chick hatching from egg | `jorte.easter.iconset.1.free_001_014,0,10,100` |
+| <img src="icons/easter-015-willow.png" width="32"> | Willow catkins | `jorte.easter.iconset.1.free_001_015,0,10,100` |
+| <img src="icons/easter-016-painting-eggs.png" width="32"> | Children painting Easter eggs | `jorte.easter.iconset.1.free_001_016,0,10,100` |
+| <img src="icons/easter-017-bunny.png" width="32"> | Bunny with Easter egg | `jorte.easter.iconset.1.free_001_017,0,10,100` |
+| <img src="icons/easter-018-cross.png" width="32"> | Golden cross | `jorte.easter.iconset.1.free_001_018,0,10,100` |
+| <img src="icons/easter-019-candles.png" width="32"> | Candles | `jorte.easter.iconset.1.free_001_019,0,10,100` |
+| <img src="icons/easter-020-flowering-branch.png" width="32"> | Flowering branch | `jorte.easter.iconset.1.free_001_020,0,10,100` |
+| <img src="icons/easter-021-kulich.png" width="32"> | Easter cake (kulich) | `jorte.easter.iconset.1.free_001_021,0,10,100` |
+| <img src="icons/jorte-372-1-shirt.png" width="32"> | Striped shirt on a line | `jorte_372_1,0,10,100` |
+| <img src="icons/jorte-114-1-barbecue.png" width="32"> | Barbecue | `jorte_114_1,0,10,100` |
+| <img src="icons/jorte-282-1-dog.png" width="32"> | Dog | `jorte_282_1,0,10,100` |
+| <img src="icons/jorte-1500-1-toast.png" width="32"> | Beer toast (animated icon) | `jorte_1500_1,0,10,100` |
+| <img src="icons/jorte-1096-1-girl-animated.png" width="32"> | Girl running (animated icon) | `jorte_1096_1,0,10,100` |
+| <img src="icons/jorte-281-1-cat.png" width="32"> | Cat | `jorte_281_1,0,10,100` |
+| <img src="icons/jorte-1010-1-hearts.png" width="32"> | Colourful hearts (animated icon) | `jorte_1010_1,0,10,100` |
 
 Icon artwork belongs to Jorte; small crops are shown only to identify each code.
