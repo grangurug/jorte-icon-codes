@@ -22,15 +22,15 @@ Small icon images for the [Jorte icon codes catalog](https://gist.github.com/gra
 | <img src="icons/jorte-55-1-money.png" width="40"> | Money | `jorte_55_1,0,10,100` |
 | <img src="icons/jorte-80-2-rings.png" width="40"> | Two wedding rings (anniversary) | `jorte_80_2,0,10,100` |
 | <img src="icons/jorte-730-1-cinema.png" width="40"> | Cinema | `jorte_730_1,0,10,100` |
-| <img src="icons/iconset9-002-stethoscope.png" width="40"> | Stethoscope (medical) | `jorte.overseacampaign.iconset.9.002,0,10,100` |
-| <img src="icons/iconset9-003-dentist.png" width="40"> | Dentist (tooth) | `jorte.overseacampaign.iconset.9.003,0,10,100` |
-| <img src="icons/babyen2-014-syringe.png" width="40"> | Syringe / vaccine | `jorte.babyen.iconset.2.f.014,0,10,100` |
-| <img src="icons/babyen2-015-pill.png" width="40"> | Pill | `jorte.babyen.iconset.2.f.015,0,10,100` |
+| <img src="icons/iconset9-002-stethoscope.png" width="40"> | Stethoscope (medical) | `jorte.overseacampaign.iconset.9.free_001_002,0,10,100` |
+| <img src="icons/iconset9-003-dentist.png" width="40"> | Dentist (tooth) | `jorte.overseacampaign.iconset.9.free_001_003,0,10,100` |
+| <img src="icons/babyen2-014-syringe.png" width="40"> | Syringe / vaccine | `jorte.babyen.iconset.2.free_001_014,0,10,100` |
+| <img src="icons/babyen2-015-pill.png" width="40"> | Pill | `jorte.babyen.iconset.2.free_001_015,0,10,100` |
 | <img src="icons/jorte-600-1-tent.png" width="40"> | Tent (camping) | `jorte_600_1,0,10,100` |
 | <img src="icons/jorte-100-1-piano.png" width="40"> | Piano | `jorte_100_1,0,10,100` |
 | <img src="icons/jorte-1480-1-confetti-animated.png" width="40"> | Confetti (animated icon) | `jorte_1480_1,0,10,100` |
-| <img src="icons/iconset6-007-warning.png" width="40"> | Red triangle with white exclamation mark (warning) | `jorte.overseacampaign.iconset.6.007,0,10,100` |
-| <img src="icons/babyen2-020-fork-spoon.png" width="40"> | Fork and spoon (variant from the 'baby' pack) | `jorte.babyen.iconset.2.f.020,0,10,100` |
+| <img src="icons/iconset6-007-warning.png" width="40"> | Red triangle with white exclamation mark (warning) | `jorte.overseacampaign.iconset.6.free_001_007,0,10,100` |
+| <img src="icons/babyen2-020-fork-spoon.png" width="40"> | Fork and spoon (variant from the 'baby' pack) | `jorte.babyen.iconset.2.free_001_020,0,10,100` |
 | <img src="icons/jorte-1098-1-dumbbells.png" width="40"> | Girl lifting dumbbells (animated icon) | `jorte_1098_1,0,10,100` |
 | <img src="icons/jorte-118-1-ice-skating.png" width="40"> | Girl ice skating | `jorte_118_1,0,10,100` |
 | <img src="icons/jorte-120-1-cat-rabbit.png" width="40"> | Cat and rabbit with heart | `jorte_120_1,0,10,100` |
@@ -43,29 +43,29 @@ Small icon images for the [Jorte icon codes catalog](https://gist.github.com/gra
 | <img src="icons/jorte-790-1-soccer.png" width="40"> | Soccer ball | `jorte_790_1,0,10,100` |
 | <img src="icons/jorte-87-1-motorbike.png" width="40"> | Child on a motorbike | `jorte_87_1,0,10,100` |
 | <img src="icons/jorte-95-1-walking.png" width="40"> | Girl walking | `jorte_95_1,0,10,100` |
-| <img src="icons/iconset6-001-yes.png" width="40"> | YES speech bubble | `jorte.overseacampaign.iconset.6.001,0,10,100` |
-| <img src="icons/iconset6-002-up.png" width="40"> | Up arrow in circle | `jorte.overseacampaign.iconset.6.002,0,10,100` |
-| <img src="icons/iconset6-003-down.png" width="40"> | Down arrow in circle | `jorte.overseacampaign.iconset.6.003,0,10,100` |
-| <img src="icons/iconset6-004-check.png" width="40"> | Check mark | `jorte.overseacampaign.iconset.6.004,0,10,100` |
-| <img src="icons/iconset6-005-circle.png" width="40"> | Circle (O) | `jorte.overseacampaign.iconset.6.005,0,10,100` |
-| <img src="icons/iconset6-006-cross.png" width="40"> | Cross (X) | `jorte.overseacampaign.iconset.6.006,0,10,100` |
-| <img src="icons/iconset6-008-smiling.png" width="40"> | Smiling face | `jorte.overseacampaign.iconset.6.008,0,10,100` |
-| <img src="icons/iconset6-009-sad.png" width="40"> | Sad face | `jorte.overseacampaign.iconset.6.009,0,10,100` |
-| <img src="icons/iconset6-010-zzz.png" width="40"> | Zzz speech bubble | `jorte.overseacampaign.iconset.6.010,0,10,100` |
-| <img src="icons/iconset6-011-asap.png" width="40"> | ASAP speech bubble | `jorte.overseacampaign.iconset.6.011,0,10,100` |
-| <img src="icons/iconset6-012-ng.png" width="40"> | NG speech bubble | `jorte.overseacampaign.iconset.6.012,0,10,100` |
-| <img src="icons/iconset6-013-ellipsis.png" width="40"> | Ellipsis speech bubble | `jorte.overseacampaign.iconset.6.013,0,10,100` |
-| <img src="icons/iconset6-014-omg.png" width="40"> | OMG speech bubble | `jorte.overseacampaign.iconset.6.014,0,10,100` |
-| <img src="icons/iconset6-015-question.png" width="40"> | Question mark speech bubble | `jorte.overseacampaign.iconset.6.015,0,10,100` |
-| <img src="icons/babyen2-013-pacifier.png" width="40"> | Pacifier (baby pack) | `jorte.babyen.iconset.2.f.013,0,10,100` |
-| <img src="icons/babyen2-016-stethoscope.png" width="40"> | Pink stethoscope (baby pack) | `jorte.babyen.iconset.2.f.016,0,10,100` |
-| <img src="icons/babyen2-017-star.png" width="40"> | Pink star outline (baby pack) | `jorte.babyen.iconset.2.f.017,0,10,100` |
-| <img src="icons/babyen2-018-baby-face.png" width="40"> | Baby face (baby pack) | `jorte.babyen.iconset.2.f.018,0,10,100` |
-| <img src="icons/babyen2-019-bottle.png" width="40"> | Baby bottle (baby pack) | `jorte.babyen.iconset.2.f.019,0,10,100` |
-| <img src="icons/babyen2-021-cake.png" width="40"> | Pink birthday cake (baby pack) | `jorte.babyen.iconset.2.f.021,0,10,100` |
-| <img src="icons/babyen2-022-onesie.png" width="40"> | Baby onesie (baby pack) | `jorte.babyen.iconset.2.f.022,0,10,100` |
-| <img src="icons/babyen2-023-diaper.png" width="40"> | Diaper (baby pack) | `jorte.babyen.iconset.2.f.023,0,10,100` |
-| <img src="icons/babyen2-024-swaddled.png" width="40"> | Swaddled baby (baby pack) | `jorte.babyen.iconset.2.f.024,0,10,100` |
-| <img src="icons/iconset9-001-ultrasound.png" width="40"> | Ultrasound monitor | `jorte.overseacampaign.iconset.9.001,0,10,100` |
+| <img src="icons/iconset6-001-yes.png" width="40"> | YES speech bubble | `jorte.overseacampaign.iconset.6.free_001_001,0,10,100` |
+| <img src="icons/iconset6-002-up.png" width="40"> | Up arrow in circle | `jorte.overseacampaign.iconset.6.free_001_002,0,10,100` |
+| <img src="icons/iconset6-003-down.png" width="40"> | Down arrow in circle | `jorte.overseacampaign.iconset.6.free_001_003,0,10,100` |
+| <img src="icons/iconset6-004-check.png" width="40"> | Check mark | `jorte.overseacampaign.iconset.6.free_001_004,0,10,100` |
+| <img src="icons/iconset6-005-circle.png" width="40"> | Circle (O) | `jorte.overseacampaign.iconset.6.free_001_005,0,10,100` |
+| <img src="icons/iconset6-006-cross.png" width="40"> | Cross (X) | `jorte.overseacampaign.iconset.6.free_001_006,0,10,100` |
+| <img src="icons/iconset6-008-smiling.png" width="40"> | Smiling face | `jorte.overseacampaign.iconset.6.free_001_008,0,10,100` |
+| <img src="icons/iconset6-009-sad.png" width="40"> | Sad face | `jorte.overseacampaign.iconset.6.free_001_009,0,10,100` |
+| <img src="icons/iconset6-010-zzz.png" width="40"> | Zzz speech bubble | `jorte.overseacampaign.iconset.6.free_001_010,0,10,100` |
+| <img src="icons/iconset6-011-asap.png" width="40"> | ASAP speech bubble | `jorte.overseacampaign.iconset.6.free_001_011,0,10,100` |
+| <img src="icons/iconset6-012-ng.png" width="40"> | NG speech bubble | `jorte.overseacampaign.iconset.6.free_001_012,0,10,100` |
+| <img src="icons/iconset6-013-ellipsis.png" width="40"> | Ellipsis speech bubble | `jorte.overseacampaign.iconset.6.free_001_013,0,10,100` |
+| <img src="icons/iconset6-014-omg.png" width="40"> | OMG speech bubble | `jorte.overseacampaign.iconset.6.free_001_014,0,10,100` |
+| <img src="icons/iconset6-015-question.png" width="40"> | Question mark speech bubble | `jorte.overseacampaign.iconset.6.free_001_015,0,10,100` |
+| <img src="icons/babyen2-013-pacifier.png" width="40"> | Pacifier (baby pack) | `jorte.babyen.iconset.2.free_001_013,0,10,100` |
+| <img src="icons/babyen2-016-stethoscope.png" width="40"> | Pink stethoscope (baby pack) | `jorte.babyen.iconset.2.free_001_016,0,10,100` |
+| <img src="icons/babyen2-017-star.png" width="40"> | Pink star outline (baby pack) | `jorte.babyen.iconset.2.free_001_017,0,10,100` |
+| <img src="icons/babyen2-018-baby-face.png" width="40"> | Baby face (baby pack) | `jorte.babyen.iconset.2.free_001_018,0,10,100` |
+| <img src="icons/babyen2-019-bottle.png" width="40"> | Baby bottle (baby pack) | `jorte.babyen.iconset.2.free_001_019,0,10,100` |
+| <img src="icons/babyen2-021-cake.png" width="40"> | Pink birthday cake (baby pack) | `jorte.babyen.iconset.2.free_001_021,0,10,100` |
+| <img src="icons/babyen2-022-onesie.png" width="40"> | Baby onesie (baby pack) | `jorte.babyen.iconset.2.free_001_022,0,10,100` |
+| <img src="icons/babyen2-023-diaper.png" width="40"> | Diaper (baby pack) | `jorte.babyen.iconset.2.free_001_023,0,10,100` |
+| <img src="icons/babyen2-024-swaddled.png" width="40"> | Swaddled baby (baby pack) | `jorte.babyen.iconset.2.free_001_024,0,10,100` |
+| <img src="icons/iconset9-001-ultrasound.png" width="40"> | Ultrasound monitor | `jorte.overseacampaign.iconset.9.free_001_001,0,10,100` |
 
 Icon artwork belongs to Jorte; small crops are shown only to identify each code.
